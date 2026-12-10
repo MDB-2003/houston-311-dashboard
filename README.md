@@ -18,7 +18,9 @@ Multi-year data is a **manual one-time ingest** (DuckDB silver/gold). There is n
 
 ```sh
 npm install
-python3 -m venv ingestion/.venv && ingestion/.venv/bin/pip install -r ingestion/requirements.txt  # once, for tests
+# once, before running tests:
+python3 -m venv ingestion/.venv && ingestion/.venv/bin/pip install -r ingestion/requirements.txt
+python3 -m venv backend/.venv && backend/.venv/bin/pip install -r backend/requirements.lock
 npm run dev
 npm test      # Python pipeline + Node/TypeScript aggregation tests
 npm run typecheck
