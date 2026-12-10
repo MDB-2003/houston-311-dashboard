@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.local
+*.tsbuildinfo
+__pycache__/
+*.pyc
+backend/.venv/
+warehouse/.venv/
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+.env.*
+!.env.example
+# Local virtual environments and rehearsal logs
+.venv/
+rehearsal_evidence/
+.DS_Store
+# Internal reports that contain local file paths
+INGESTION_PHASE3B_REPORT.md
+INGESTION_PHASE3C_REPORT.md
+INGESTION_PHASE3E_REHEARSAL_REPORT.md

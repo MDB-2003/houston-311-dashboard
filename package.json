@@ -1,0 +1,30 @@
+{
+  "name": "houston-311-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "ingestion/.venv/bin/python -m unittest discover -s tests -p \"test_*.py\" -v && node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:backend": "backend/.venv/bin/python -m unittest discover -s backend/tests -p \"test_*.py\" -v",
+    "test:integration": "node --test backend/tests/frontend-integration.mjs",
+    "pipeline:seed-2025": "warehouse/.venv/bin/python -m pipeline.seed_2025",
+    "pipeline:build": "warehouse/.venv/bin/python -m pipeline.build_all"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.5"
+  }
+}

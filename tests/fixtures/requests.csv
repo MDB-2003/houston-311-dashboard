@@ -1,0 +1,9 @@
+Case Number,Created Date Local,Closed Date,Resolve By Time,Extract Date,Department,Incident Case Type,Status,Channel
+same,2025-01-01 00:00:00,2025-01-01 00:00:00,,,A,Leak,Service Completed,Phone
+same,2025-01-02 00:00:00,2025-01-03 00:00:00,,,A,Leak,Service Completed,Phone
+b,2025-02-01 00:00:00,2025-02-04 00:00:00,,,B,Trash,Service Completed,Portal
+c,2025-02-02 00:00:00,2025-02-09 00:00:00,,,B,Trash,Service Completed,Portal
+d,2025-03-01 00:00:00,2025-03-31 00:00:00,,,A,Leak,Service Completed,Phone
+e,2025-03-02 00:00:00,,2025-03-03 00:00:00,2026-01-01 00:00:00,A,Leak,Routed,Phone
+f,2025-03-03 00:00:00,2025-03-02 00:00:00,,,B,Trash,Service Completed,Phone
+g,2025-12-31 00:00:00,2026-01-01 00:00:00,,,B,Trash,Service Completed,Portal

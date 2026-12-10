@@ -1,0 +1,463 @@
+{
+  "year": 2022,
+  "formula": "attentionScore = incident_count * median_resolution_hours (valid intervals only; not a City SLA)",
+  "incidents": [
+    {
+      "incident": "Uncollected Service Units",
+      "count": 6446,
+      "medianHours": 21561.17888888889,
+      "validResolution": 6446,
+      "missingClosure": 0,
+      "attentionScore": 138983359.1177778
+    },
+    {
+      "incident": "Nuisance On Property",
+      "count": 18857,
+      "medianHours": 952.1395833333333,
+      "validResolution": 18838,
+      "missingClosure": 19,
+      "attentionScore": 17954496.12291667
+    },
+    {
+      "incident": "Graffiti - CenterPoint Electrical Equipment",
+      "count": 216,
+      "medianHours": 19544.989027777778,
+      "validResolution": 216,
+      "missingClosure": 0,
+      "attentionScore": 4221717.63
+    },
+    {
+      "incident": "Missed Garbage Pickup",
+      "count": 27627,
+      "medianHours": 143.80069444444445,
+      "validResolution": 27626,
+      "missingClosure": 1,
+      "attentionScore": 3972781.785416667
+    },
+    {
+      "incident": "Container Placement",
+      "count": 370,
+      "medianHours": 8257.543611111112,
+      "validResolution": 370,
+      "missingClosure": 0,
+      "attentionScore": 3055291.1361111114
+    },
+    {
+      "incident": "Junk Motor Vehicle",
+      "count": 1941,
+      "medianHours": 1487.3475,
+      "validResolution": 1941,
+      "missingClosure": 0,
+      "attentionScore": 2886941.4975
+    },
+    {
+      "incident": "Heavy Trash Violation",
+      "count": 7809,
+      "medianHours": 368.7275,
+      "validResolution": 7809,
+      "missingClosure": 0,
+      "attentionScore": 2879393.0475000003
+    },
+    {
+      "incident": "Container Replacement",
+      "count": 9866,
+      "medianHours": 284.1663888888889,
+      "validResolution": 9866,
+      "missingClosure": 0,
+      "attentionScore": 2803585.592777778
+    },
+    {
+      "incident": "Container Repair",
+      "count": 8148,
+      "medianHours": 312.5184722222222,
+      "validResolution": 8148,
+      "missingClosure": 0,
+      "attentionScore": 2546400.5116666667
+    },
+    {
+      "incident": "Graffiti - ATT Telephone Equipment",
+      "count": 109,
+      "medianHours": 19544.13861111111,
+      "validResolution": 109,
+      "missingClosure": 0,
+      "attentionScore": 2130311.108611111
+    },
+    {
+      "incident": "SWM Escalation",
+      "count": 11377,
+      "medianHours": 184.41611111111112,
+      "validResolution": 11377,
+      "missingClosure": 0,
+      "attentionScore": 2098102.0961111113
+    },
+    {
+      "incident": "Missed Recycling Pickup",
+      "count": 21733,
+      "medianHours": 93.85777777777778,
+      "validResolution": 21733,
+      "missingClosure": 0,
+      "attentionScore": 2039811.0844444446
+    },
+    {
+      "incident": "Recycling Participation NEW",
+      "count": 6230,
+      "medianHours": 315.5684722222222,
+      "validResolution": 6230,
+      "missingClosure": 0,
+      "attentionScore": 1965991.5819444444
+    },
+    {
+      "incident": "City Park Electrical Hazard",
+      "count": 87,
+      "medianHours": 19976.07277777778,
+      "validResolution": 87,
+      "missingClosure": 0,
+      "attentionScore": 1737918.3316666668
+    },
+    {
+      "incident": "Parking Violation",
+      "count": 14606,
+      "medianHours": 113.75347222222223,
+      "validResolution": 14606,
+      "missingClosure": 0,
+      "attentionScore": 1661483.215277778
+    }
+  ],
+  "slowestIncidents": [
+    {
+      "incident": "Uncollected Service Units",
+      "count": 6446,
+      "medianHours": 21561.17888888889,
+      "validResolution": 6446,
+      "missingClosure": 0,
+      "attentionScore": 138983359.1177778
+    },
+    {
+      "incident": "City Park Electrical Hazard",
+      "count": 87,
+      "medianHours": 19976.07277777778,
+      "validResolution": 87,
+      "missingClosure": 0,
+      "attentionScore": 1737918.3316666668
+    },
+    {
+      "incident": "City Park Fence Repair",
+      "count": 52,
+      "medianHours": 19931.408333333333,
+      "validResolution": 52,
+      "missingClosure": 0,
+      "attentionScore": 1036433.2333333333
+    },
+    {
+      "incident": "Graffiti - CenterPoint Electrical Equipment",
+      "count": 216,
+      "medianHours": 19544.989027777778,
+      "validResolution": 216,
+      "missingClosure": 0,
+      "attentionScore": 4221717.63
+    },
+    {
+      "incident": "Graffiti - ATT Telephone Equipment",
+      "count": 109,
+      "medianHours": 19544.13861111111,
+      "validResolution": 109,
+      "missingClosure": 0,
+      "attentionScore": 2130311.108611111
+    },
+    {
+      "incident": "Container Placement",
+      "count": 370,
+      "medianHours": 8257.543611111112,
+      "validResolution": 370,
+      "missingClosure": 0,
+      "attentionScore": 3055291.1361111114
+    },
+    {
+      "incident": "Graffiti - City Bridge",
+      "count": 91,
+      "medianHours": 2705.903888888889,
+      "validResolution": 91,
+      "missingClosure": 0,
+      "attentionScore": 246237.2538888889
+    },
+    {
+      "incident": "Property Damage",
+      "count": 107,
+      "medianHours": 2106.721666666667,
+      "validResolution": 107,
+      "missingClosure": 0,
+      "attentionScore": 225419.21833333335
+    },
+    {
+      "incident": "Junk Motor Vehicle",
+      "count": 1941,
+      "medianHours": 1487.3475,
+      "validResolution": 1941,
+      "missingClosure": 0,
+      "attentionScore": 2886941.4975
+    },
+    {
+      "incident": "Dangerous Building",
+      "count": 1015,
+      "medianHours": 1129.5030555555556,
+      "validResolution": 1007,
+      "missingClosure": 8,
+      "attentionScore": 1146445.601388889
+    }
+  ],
+  "departments": [
+    {
+      "department": "Solid Waste Management",
+      "count": 138293,
+      "medianHours": 171.7473611111111,
+      "validResolution": 138292,
+      "missingClosure": 1,
+      "attentionScore": 23751457.81013889
+    },
+    {
+      "department": "Neighborhoods",
+      "count": 32664,
+      "medianHours": 648.7155555555555,
+      "validResolution": 32550,
+      "missingClosure": 114,
+      "attentionScore": 21189644.906666666
+    },
+    {
+      "department": "External Referral",
+      "count": 549,
+      "medianHours": 19209.271666666667,
+      "validResolution": 549,
+      "missingClosure": 0,
+      "attentionScore": 10545890.145
+    },
+    {
+      "department": "Public Works",
+      "count": 172207,
+      "medianHours": 21.09847222222222,
+      "validResolution": 171996,
+      "missingClosure": 211,
+      "attentionScore": 3633304.605972222
+    },
+    {
+      "department": "Parking Management",
+      "count": 15669,
+      "medianHours": 119.03166666666667,
+      "validResolution": 15668,
+      "missingClosure": 1,
+      "attentionScore": 1865107.185
+    },
+    {
+      "department": "Health",
+      "count": 3845,
+      "medianHours": 475.85083333333336,
+      "validResolution": 3845,
+      "missingClosure": 0,
+      "attentionScore": 1829646.4541666668
+    },
+    {
+      "department": "Parks and Recreation",
+      "count": 8846,
+      "medianHours": 195.02791666666667,
+      "validResolution": 8846,
+      "missingClosure": 0,
+      "attentionScore": 1725216.9508333334
+    },
+    {
+      "department": "Houston Fire Department",
+      "count": 1779,
+      "medianHours": 102.95333333333333,
+      "validResolution": 1776,
+      "missingClosure": 3,
+      "attentionScore": 183153.98
+    },
+    {
+      "department": "Finance",
+      "count": 403,
+      "medianHours": 43.4375,
+      "validResolution": 403,
+      "missingClosure": 0,
+      "attentionScore": 17505.3125
+    }
+  ],
+  "places": [
+    {
+      "place": "GREATER HEIGHTS",
+      "count": 12745,
+      "medianHours": 75.79750000000001,
+      "validResolution": 12728,
+      "missingClosure": 17,
+      "attentionScore": 966039.1375000002
+    },
+    {
+      "place": "ALIEF",
+      "count": 12567,
+      "medianHours": 55.16388888888889,
+      "validResolution": 12561,
+      "missingClosure": 6,
+      "attentionScore": 693244.5916666667
+    },
+    {
+      "place": "CENTRAL SOUTHWEST",
+      "count": 12152,
+      "medianHours": 117.79875,
+      "validResolution": 12144,
+      "missingClosure": 8,
+      "attentionScore": 1431490.41
+    },
+    {
+      "place": "NEARTOWN - MONTROSE",
+      "count": 10661,
+      "medianHours": 62.91902777777778,
+      "validResolution": 10648,
+      "missingClosure": 13,
+      "attentionScore": 670779.7551388888
+    },
+    {
+      "place": "WASHINGTON AVENUE COALITION / MEMORIAL PARK",
+      "count": 10348,
+      "medianHours": 61.964166666666664,
+      "validResolution": 10323,
+      "missingClosure": 25,
+      "attentionScore": 641205.1966666667
+    },
+    {
+      "place": "NORTHSIDE/NORTHLINE",
+      "count": 10213,
+      "medianHours": 147.28958333333333,
+      "validResolution": 10202,
+      "missingClosure": 11,
+      "attentionScore": 1504268.5145833332
+    },
+    {
+      "place": "NEAR NORTHSIDE",
+      "count": 8630,
+      "medianHours": 163.04722222222222,
+      "validResolution": 8624,
+      "missingClosure": 6,
+      "attentionScore": 1407097.5277777778
+    },
+    {
+      "place": "SOUTH BELT / ELLINGTON",
+      "count": 8273,
+      "medianHours": 114.16874999999999,
+      "validResolution": 8264,
+      "missingClosure": 9,
+      "attentionScore": 944518.0687499999
+    },
+    {
+      "place": "CENTRAL NORTHWEST",
+      "count": 8254,
+      "medianHours": 99.20847222222223,
+      "validResolution": 8246,
+      "missingClosure": 8,
+      "attentionScore": 818866.7297222223
+    },
+    {
+      "place": "ACRES HOME",
+      "count": 7953,
+      "medianHours": 119.12444444444445,
+      "validResolution": 7951,
+      "missingClosure": 2,
+      "attentionScore": 947396.7066666667
+    },
+    {
+      "place": "GOLFCREST / BELLFORT / REVEILLE",
+      "count": 7833,
+      "medianHours": 97.05083333333333,
+      "validResolution": 7828,
+      "missingClosure": 5,
+      "attentionScore": 760199.1775
+    },
+    {
+      "place": "SUNNYSIDE",
+      "count": 7267,
+      "medianHours": 100.37444444444445,
+      "validResolution": 7263,
+      "missingClosure": 4,
+      "attentionScore": 729421.0877777778
+    },
+    {
+      "place": "GREATER FIFTH WARD",
+      "count": 7035,
+      "medianHours": 122.41861111111112,
+      "validResolution": 7030,
+      "missingClosure": 5,
+      "attentionScore": 861214.9291666667
+    },
+    {
+      "place": "FORT BEND HOUSTON",
+      "count": 6669,
+      "medianHours": 106.42444444444445,
+      "validResolution": 6661,
+      "missingClosure": 8,
+      "attentionScore": 709744.62
+    },
+    {
+      "place": "SOUTH ACRES / CRESTMONT PARK",
+      "count": 6597,
+      "medianHours": 90.39625000000001,
+      "validResolution": 6590,
+      "missingClosure": 7,
+      "attentionScore": 596344.06125
+    }
+  ],
+  "placeField": "Customer SuperNeighborhood",
+  "topByVolume": [
+    {
+      "incident": "Water Leak",
+      "count": 36402,
+      "share": 0.09722211093929027
+    },
+    {
+      "incident": "Missed Garbage Pickup",
+      "count": 27627,
+      "share": 0.07378592546892401
+    },
+    {
+      "incident": "Missed Recycling Pickup",
+      "count": 21733,
+      "share": 0.058044287045865485
+    },
+    {
+      "incident": "Sewer Wastewater",
+      "count": 20065,
+      "share": 0.05358940871372065
+    },
+    {
+      "incident": "Traffic Signal Maintenance",
+      "count": 19214,
+      "share": 0.05131656611140935
+    },
+    {
+      "incident": "Nuisance On Property",
+      "count": 18857,
+      "share": 0.05036309395039274
+    },
+    {
+      "incident": "Water Service",
+      "count": 14797,
+      "share": 0.03951968506039993
+    },
+    {
+      "incident": "Parking Violation",
+      "count": 14606,
+      "share": 0.039009564100304206
+    },
+    {
+      "incident": "SWM Escalation",
+      "count": 11377,
+      "share": 0.030385582005282824
+    },
+    {
+      "incident": "Container Replacement",
+      "count": 9866,
+      "share": 0.02635001776075594
+    }
+  ],
+  "medianHours": 87.95111111111112,
+  "records": 374421,
+  "notes": [
+    "Department volume is a workload proxy, not staffing or labour capacity.",
+    "Place rankings use Super Neighborhood aggregates only; addresses are not published."
+  ]
+}

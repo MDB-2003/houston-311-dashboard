@@ -1,0 +1,2 @@
+# Separate offline adapter dependency; not a backend or frontend dependency.
+pandas==3.0.6

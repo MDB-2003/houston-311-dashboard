@@ -1,0 +1,261 @@
+{
+  "years": [
+    {
+      "year": 2021,
+      "records": 189152,
+      "medianHours": 96.78708333333333,
+      "missingClosure": 0,
+      "snapshotId": "4d40ff4137f53bd9e16ae9603cea1b411e2e03748464511c5ca694e027d0bded",
+      "coverageNote": "2021 City export is Jul\u2013Dec only; Jan\u2013Jun link returns 404",
+      "topAttention": [
+        {
+          "incident": "Nuisance On Property",
+          "count": 10811,
+          "medianHours": 1947.3929166666667,
+          "validResolution": 10458,
+          "missingClosure": 0,
+          "attentionScore": 21053264.82208333
+        },
+        {
+          "incident": "Junk Motor Vehicle",
+          "count": 985,
+          "medianHours": 2513.215833333333,
+          "validResolution": 962,
+          "missingClosure": 0,
+          "attentionScore": 2475517.595833333
+        },
+        {
+          "incident": "Mow Esplanade or Median",
+          "count": 502,
+          "medianHours": 4566.762222222222,
+          "validResolution": 498,
+          "missingClosure": 0,
+          "attentionScore": 2292514.635555555
+        },
+        {
+          "incident": "Missed Garbage Pickup",
+          "count": 14315,
+          "medianHours": 137.46055555555554,
+          "validResolution": 13855,
+          "missingClosure": 0,
+          "attentionScore": 1967747.8527777777
+        },
+        {
+          "incident": "Missed Heavy Trash Pickup",
+          "count": 7174,
+          "medianHours": 261.7897222222222,
+          "validResolution": 6994,
+          "missingClosure": 0,
+          "attentionScore": 1878079.4672222221
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "records": 374421,
+      "medianHours": 87.95111111111112,
+      "missingClosure": 414,
+      "snapshotId": "95a63fdbfa4da6c051bb4e27769b984dba56b3d0418a9d8b75e6076263b14f2d",
+      "coverageNote": null,
+      "topAttention": [
+        {
+          "incident": "Uncollected Service Units",
+          "count": 6446,
+          "medianHours": 21561.17888888889,
+          "validResolution": 6446,
+          "missingClosure": 0,
+          "attentionScore": 138983359.1177778
+        },
+        {
+          "incident": "Nuisance On Property",
+          "count": 18857,
+          "medianHours": 952.1395833333333,
+          "validResolution": 18838,
+          "missingClosure": 19,
+          "attentionScore": 17954496.12291667
+        },
+        {
+          "incident": "Graffiti - CenterPoint Electrical Equipment",
+          "count": 216,
+          "medianHours": 19544.989027777778,
+          "validResolution": 216,
+          "missingClosure": 0,
+          "attentionScore": 4221717.63
+        },
+        {
+          "incident": "Missed Garbage Pickup",
+          "count": 27627,
+          "medianHours": 143.80069444444445,
+          "validResolution": 27626,
+          "missingClosure": 1,
+          "attentionScore": 3972781.785416667
+        },
+        {
+          "incident": "Container Placement",
+          "count": 370,
+          "medianHours": 8257.543611111112,
+          "validResolution": 370,
+          "missingClosure": 0,
+          "attentionScore": 3055291.1361111114
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "records": 401813,
+      "medianHours": 92.24277777777777,
+      "missingClosure": 985,
+      "snapshotId": "277a945469155e7a3cc60496154905c91910a0ef354f395ae55853dc7e979a63",
+      "coverageNote": null,
+      "topAttention": [
+        {
+          "incident": "Uncollected Service Units",
+          "count": 3239,
+          "medianHours": 15228.605833333333,
+          "validResolution": 3239,
+          "missingClosure": 0,
+          "attentionScore": 49325454.29416667
+        },
+        {
+          "incident": "Nuisance On Property",
+          "count": 18332,
+          "medianHours": 1002.2045833333334,
+          "validResolution": 18264,
+          "missingClosure": 68,
+          "attentionScore": 18372414.421666667
+        },
+        {
+          "incident": "Tree Trim",
+          "count": 3372,
+          "medianHours": 1702.2279166666667,
+          "validResolution": 3370,
+          "missingClosure": 2,
+          "attentionScore": 5739912.535
+        },
+        {
+          "incident": "Tree Removal",
+          "count": 2860,
+          "medianHours": 1491.162361111111,
+          "validResolution": 2856,
+          "missingClosure": 4,
+          "attentionScore": 4264724.352777777
+        },
+        {
+          "incident": "Heavy Trash Violation",
+          "count": 7846,
+          "medianHours": 500.9372222222222,
+          "validResolution": 7845,
+          "missingClosure": 1,
+          "attentionScore": 3930353.4455555556
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "records": 481117,
+      "medianHours": 94.11944444444444,
+      "missingClosure": 1923,
+      "snapshotId": "5ffc83527054fc7c264ebcb175b0e9db0d57ff54893125deefd3ca1372f09f32",
+      "coverageNote": null,
+      "topAttention": [
+        {
+          "incident": "Nuisance On Property",
+          "count": 25186,
+          "medianHours": 1790.8680555555557,
+          "validResolution": 24752,
+          "missingClosure": 434,
+          "attentionScore": 45104802.847222224
+        },
+        {
+          "incident": "Storm Debris Collection",
+          "count": 33215,
+          "medianHours": 817.3763888888889,
+          "validResolution": 33215,
+          "missingClosure": 0,
+          "attentionScore": 27149156.756944444
+        },
+        {
+          "incident": "Tree Trim",
+          "count": 4405,
+          "medianHours": 1374.9693055555554,
+          "validResolution": 4298,
+          "missingClosure": 107,
+          "attentionScore": 6056739.790972222
+        },
+        {
+          "incident": "Missed Heavy Trash Pickup",
+          "count": 23454,
+          "medianHours": 240.3188888888889,
+          "validResolution": 23454,
+          "missingClosure": 0,
+          "attentionScore": 5636439.22
+        },
+        {
+          "incident": "Junk Motor Vehicle",
+          "count": 2062,
+          "medianHours": 1754.4547222222222,
+          "validResolution": 2048,
+          "missingClosure": 14,
+          "attentionScore": 3617685.637222222
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "records": 445475,
+      "medianHours": 136.91194444444446,
+      "missingClosure": 30238,
+      "snapshotId": "a4264892527cb1706255f2d2bc31c247b3cc11c306df2261daa585338e7e741a",
+      "coverageNote": null,
+      "topAttention": [
+        {
+          "incident": "Weeds/Trash/Stagnant Water on Property",
+          "count": 14054,
+          "medianHours": 4791.766805555555,
+          "validResolution": 7024,
+          "missingClosure": 7030,
+          "attentionScore": 67343490.68527777
+        },
+        {
+          "incident": "Nuisance On Property",
+          "count": 10343,
+          "medianHours": 4369.271944444445,
+          "validResolution": 8802,
+          "missingClosure": 1541,
+          "attentionScore": 45191379.72138889
+        },
+        {
+          "incident": "SWM Escalation",
+          "count": 15977,
+          "medianHours": 1247.9186111111112,
+          "validResolution": 15285,
+          "missingClosure": 692,
+          "attentionScore": 19937995.649722222
+        },
+        {
+          "incident": "Trash Dumping or Illegal Dumpsite",
+          "count": 9589,
+          "medianHours": 1282.1418055555555,
+          "validResolution": 8742,
+          "missingClosure": 847,
+          "attentionScore": 12294457.773472222
+        },
+        {
+          "incident": "Missed Heavy Trash Pickup",
+          "count": 22106,
+          "medianHours": 549.975,
+          "validResolution": 20481,
+          "missingClosure": 1625,
+          "attentionScore": 12157747.35
+        }
+      ]
+    }
+  ],
+  "defaultYear": 2025,
+  "generated": "2026-11-23T22:02:19Z",
+  "notes": [
+    "Manual one-time ingest for portfolio; no automatic City scrape or refresh.",
+    "2021 coverage is Jul\u2013Dec only because the City Jan\u2013Jun link returns 404.",
+    "attentionScore = count * median resolution hours; not an official SLA metric."
+  ]
+}
