@@ -1,5 +1,15 @@
 # H311 — Houston
 
+## Why I built this
+
+There's a road near my home that I take to the gym every day. I noticed a water leak there, and it stayed for almost two weeks.
+
+That got me wondering: how many leaks like this are happening, which kinds of work need more attention, and what do people in Houston complain about most across all city services?
+
+That's how I found Houston 311. 311 is the number you call in Houston to report a complaint, and this project looks at those requests to answer my questions.
+
+## About the project
+
 A React, TypeScript, and Vite analytics frontend for Houston service requests across **2021–2025** (year selector). Overview includes an attention ranking (volume × median close time). The dashboard and data-grounded assistant share a restrained visual system. Recharts and Lucide remain the existing visualization dependencies; no UI libraries were added.
 
 Multi-year data is a **manual one-time ingest** (DuckDB silver/gold). There is no automatic City scrape. See [PIPELINE.md](PIPELINE.md) and [DEPLOY.md](DEPLOY.md).
